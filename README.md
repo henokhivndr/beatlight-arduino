@@ -23,4 +23,4 @@ Saat nilai analog melebihi threshold, sistem menganggap lagu diputar dan LED aka
 Project ini disimulasikan menggunakan Wokwi.
 
 ## 👤 Author
-Henokh Sitorus
+Henokh Ivander Sitorus
